@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.6 -apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;background:#f0f0f1;color:#1d2327}
+a{color:#2271b1;text-decoration:none}a:hover{text-decoration:underline}
+body.admin{display:flex;min-height:100vh}
+.admin-menu{width:180px;background:#1d2327;flex-shrink:0}
+.admin-menu .brand{padding:14px 16px;font-size:16px;font-weight:700}.admin-menu .brand a{color:#fff}
+.admin-menu nav a{display:block;padding:10px 16px;color:#c3c4c7}
+.admin-menu nav a:hover{background:#2c3338;color:#72aee6;text-decoration:none}
+.admin-menu nav a.on{background:#2271b1;color:#fff}
+.badge{background:#d63638;color:#fff;border-radius:10px;padding:0 7px;font-size:11px}
+.admin-main{flex:1;min-width:0}
+.topbar{background:#23282d;color:#c3c4c7;display:flex;justify-content:space-between;padding:6px 20px}
+.topbar a{color:#c3c4c7}
+.content{padding:10px 24px 40px}
+h1{font-weight:400;font-size:23px;margin:18px 0 14px}
+.notice{background:#fff;border-left:4px solid #00a32a;padding:10px 14px;margin:10px 0;box-shadow:0 1px 1px rgba(0,0,0,.05)}
+.notice.err{border-color:#d63638}
+.panel{background:#fff;border:1px solid #c3c4c7;padding:14px 18px;margin-bottom:16px}
+.panel h2,.panel h3{margin:0 0 10px;font-size:14px}
+.cards{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.card{background:#fff;border:1px solid #c3c4c7;padding:14px 20px;min-width:120px}.card b{display:block;font-size:26px}
+table{width:100%;border-collapse:collapse;background:#fff}
+table.list{border:1px solid #c3c4c7}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #f0f0f1}
+th{background:#fafafa}
+td.actions{white-space:nowrap;text-align:right}
+input,textarea,select{font:inherit;width:100%;padding:7px 9px;border:1px solid #8c8f94;border-radius:3px;background:#fff}
+label{display:block;margin-bottom:10px;font-weight:600}
+label.check{font-weight:400;margin-bottom:4px}label.check input{width:auto}
+.btn,button{font:inherit;cursor:pointer;padding:6px 14px;border:1px solid #2271b1;border-radius:3px;background:#f6f7f7;color:#2271b1}
+.btn.primary{background:#2271b1;color:#fff}.btn:hover{text-decoration:none}
+form.inline{display:inline}
+button.link{border:0;background:none;padding:0 6px;color:#2271b1}button.danger{color:#d63638}
+.stack{max-width:520px}
+.inline-form{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.inline-form input:not([type=file]){width:260px}
+.filters{margin-left:12px;color:#646970}
+.editor .cols{display:grid;grid-template-columns:1fr 260px;gap:20px}
+@media(max-width:900px){.editor .cols{grid-template-columns:1fr}.admin-menu{width:120px}}
+.title-input{font-size:22px;padding:10px;margin-bottom:10px}
+.toolbar{background:#f6f7f7;border:1px solid #8c8f94;border-bottom:0;padding:4px;display:flex;gap:4px;flex-wrap:wrap}
+.toolbar button{padding:2px 10px}
+#content{font-family:ui-monospace,Menlo,Consolas,monospace;border-radius:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.thumb{background:#fff;border:1px solid #c3c4c7;padding:8px}.thumb img{width:100%;height:120px;object-fit:cover;display:block;margin-bottom:6px}
+.thumb input{font-size:11px;padding:3px}
+body.login{display:grid;place-items:center;min-height:100vh}
+.login-box{width:320px;background:#fff;padding:24px;border:1px solid #c3c4c7}
+.login-box h1{text-align:center;font-weight:700}.login-box .btn{width:100%;padding:8px}

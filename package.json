@@ -1,0 +1,12 @@
+{
+  "name": "nodepress",
+  "version": "1.0.0",
+  "description": "WordPress 스타일의 미니 CMS (Node.js + node:sqlite, 외부 의존성 없음)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning server.js"
+  },
+  "engines": { "node": ">=22.13" }
+}
